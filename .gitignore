@@ -1,0 +1,26 @@
+# --- secrets & personal data: never commit ---
+# Shopee session cookies
+*.pkl
+shopee-scraper/chrome-profile/
+*.db
+shopee-scraper/shopee_*.csv
+shopee-scraper/shopee_*.json
+.claude/
+.env
+*.local
+
+# --- dependencies / build output ---
+node_modules/
+dist/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# --- editor / OS ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.log
